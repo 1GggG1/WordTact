@@ -57,6 +57,14 @@ sections and occasions. An approved new paragraph does not silently become the s
 When a claim seems wrong or undersourced, flag it separately if material; editing is not fact
 verification, and unsupported certainty must not replace the source's uncertainty.
 
+When a passage argues for a conclusion, check what the evidence in the original supports,
+even if the edit preserves its meaning. For a material gap, quote the conclusion, identify
+its stated basis and explain which inference still needs support. For example, a nonrandom
+comparison can show a lower error in one group while leaving open whether the method caused
+the difference. Flag an unsupported inference already present in the original in a note to
+the author and preserve the author's claim during a language-only edit. If the edit introduced
+the inference, restore the original's narrower wording. Never invent the missing evidence.
+
 ## Independent review: ask once, default on, allow refusal
 
 The normal offer is one independent reviewer after the main edit. Ask once near the start,
@@ -78,6 +86,10 @@ to an expensive model. Use one reviewer unless the user requests more. Recheck i
 against the source; agreement is not proof. If there is no reviewer tool, complete the main edit
 and state that independent review was unavailable when reporting verification. Never label
 your own rereading independent review. For review-only tasks, compare independent findings.
+
+Include this evidence check in the reviewer's brief when a passage draws a conclusion.
+Ask the reviewer to locate the inference and its basis under the neutral version labels.
+Use the original when deciding whether to flag an existing gap or correct the edit.
 
 ## Deliver and protect the file
 
