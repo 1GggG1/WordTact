@@ -10,16 +10,12 @@ and the strength of claims.
 The skill lives in [general/wordtact/](general/wordtact/SKILL.md). It works directly
 with the text you provide and does not need Python or a writing-project setup.
 
-## 2026-11-04 release
+## Releases and downloads
 
-The general edition now includes two independently discoverable skills: `wordtact` for
-editing and `conversational-register` for everyday user–AI conversation. The Chinese fiction
-edition adds `novel-conversation` for author collaboration and `novel-dialogue` for character
-speech, integrated into its discussion, planning, drafting and review routes.
+WordTact (2026-12-11) now checks whether the evidence in a passage supports its conclusion. When a language edit encounters a gap in the original argument, it preserves the author's claim and flags the inference that needs support. If the edit introduces a stronger claim, it restores the original wording.
 
-- [Download the general edition](https://github.com/1GggG1/WordTact/releases/download/2026-11-04/wordtact-general-20261104.zip): both skills and an optional installer; see [installation instructions](general/INSTALL.md).
-- [Download Zhanghui for Chinese fiction](https://github.com/1GggG1/WordTact/releases/download/2026-11-04/novel-superpower-full-20261104.zip): the full fiction workflow; see the [Chinese guide](novel/README.md).
-- [Release notes and checksums](https://github.com/1GggG1/WordTact/releases/tag/2026-11-04).
+- [Download the general edition](https://github.com/1GggG1/WordTact/releases/download/2026-12-11/wordtact-general-20261211.zip), which includes `wordtact`, `conversational-register` and an optional installer. [Installation guide](general/INSTALL.md) · [General edition release notes and checksum](https://github.com/1GggG1/WordTact/releases/tag/2026-12-11)
+- [Download Zhanghui for Chinese fiction](https://github.com/1GggG1/WordTact/releases/download/2026-11-04/novel-superpower-full-20261104.zip) for the full fiction workflow from 2026-11-04. [Chinese guide](novel/README.md) · [Zhanghui release notes and checksums](https://github.com/1GggG1/WordTact/releases/tag/2026-11-04)
 
 ## Use it
 

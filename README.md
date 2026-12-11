@@ -14,15 +14,12 @@
 各有口吻，不把人物都改成同一种声音。通用版直接处理已有文本，无需小说项目或
 Python；论文会额外检查术语、引用、数量关系和结论强度。
 
-## 2026-11-04 更新与下载
+## 更新与下载
 
-通用版新增独立的 `conversational-register`，与 `wordtact` 平级安装，分别负责日常
-AI 对话与文本润色。小说版新增 `novel-conversation` 和 `novel-dialogue`，分别处理
-作者协作沟通与人物对白，已接入讨论、规划、扩写和审稿流程。
+WordTact 通用版（2026-12-11）新增论证检查。原稿的结论超出证据时，语言润色会保留作者的表述，并指出哪一步推断仍需支持。如果改稿引入了更强的结论，则恢复原稿的表述。
 
-- [下载 WordTact 通用版](https://github.com/1GggG1/WordTact/releases/download/2026-11-04/wordtact-general-20261104.zip)：包含两项技能和可选安装器，见[安装说明](general/INSTALL.md)。
-- [下载章回小说版](https://github.com/1GggG1/WordTact/releases/download/2026-11-04/novel-superpower-full-20261104.zip)：保留完整小说工作流，见[使用说明](novel/README.md)。
-- [本次发布说明与校验文件](https://github.com/1GggG1/WordTact/releases/tag/2026-11-04)。
+- [下载 WordTact 通用版](https://github.com/1GggG1/WordTact/releases/download/2026-12-11/wordtact-general-20261211.zip)，包含 `wordtact`、`conversational-register` 和可选安装器。[安装说明](general/INSTALL.md) · [通用版发布说明与校验文件](https://github.com/1GggG1/WordTact/releases/tag/2026-12-11)
+- [下载章回小说版](https://github.com/1GggG1/WordTact/releases/download/2026-11-04/novel-superpower-full-20261104.zip)，沿用 2026-11-04 的完整小说工作流。[使用说明](novel/README.md) · [章回发布说明与校验文件](https://github.com/1GggG1/WordTact/releases/tag/2026-11-04)
 
 ## 怎么用
 
